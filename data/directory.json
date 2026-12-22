@@ -1,0 +1,7 @@
+{
+  "_note": "Made-up sample data. These people and groups do not exist. Maps a user's email to the groups they belong to.",
+  "users": {
+    "alice@example.com": ["all-staff", "finance"],
+    "bob@example.com": ["all-staff", "engineering"]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_note": "Made-up sample data. These documents, people and figures do not exist. 'allowed' lists who may read each document: group:<name> or user:<email>.",
+  "documents": [
+    {
+      "id": "fin-001",
+      "title": "Q3 revenue forecast",
+      "url": "https://example.com/#fin-001",
+      "text": "Revenue forecast for Q3. The forecast assumes revenue from renewals grows and new revenue stays flat. Forecast owners: finance.",
+      "allowed": ["group:finance"]
+    },
+    {
+      "id": "fin-002",
+      "title": "Revenue forecast method",
+      "url": "https://example.com/#fin-002",
+      "text": "How the finance team builds the revenue forecast each quarter, and which revenue lines are excluded from the forecast.",
+      "allowed": ["group:finance"]
+    },
+    {
+      "id": "fin-003",
+      "title": "Salary bands",
+      "url": "https://example.com/#fin-003",
+      "text": "Salary bands by level. Restricted to finance.",
+      "allowed": ["group:finance"]
+    },
+    {
+      "id": "eng-001",
+      "title": "Revenue dashboard pipeline",
+      "url": "https://example.com/#eng-001",
+      "text": "The nightly batch that loads billing data into the revenue dashboard. It does not produce the forecast.",
+      "allowed": ["group:engineering"]
+    },
+    {
+      "id": "eng-002",
+      "title": "On-call handbook",
+      "url": "https://example.com/#eng-002",
+      "text": "Who is on call, how to page them, and what to check first when the search service is slow.",
+      "allowed": ["group:engineering"]
+    },
+    {
+      "id": "all-001",
+      "title": "All-hands notes",
+      "url": "https://example.com/#all-001",
+      "text": "Notes from the all-hands meeting. Revenue was discussed at a high level; the detailed forecast is with finance.",
+      "allowed": ["group:all-staff"]
+    },
+    {
+      "id": "all-002",
+      "title": "Office holiday calendar",
+      "url": "https://example.com/#all-002",
+      "text": "Public holidays and office closure days for the year.",
+      "allowed": ["group:all-staff"]
+    },
+    {
+      "id": "shr-001",
+      "title": "Pricing review",
+      "url": "https://example.com/#shr-001",
+      "text": "Review of list prices and their effect on revenue. Shared with finance and one engineer for the billing work.",
+      "allowed": ["group:finance", "user:bob@example.com"]
+    }
+  ]
+}
